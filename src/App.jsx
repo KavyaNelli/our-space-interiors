@@ -8,7 +8,7 @@ function App() {
       <Routes>
         <Route path="/insta" element={<InstaLanding />} />
         <Route path="/home" element={<Home />} />
-        <Route path="/" element={<InstaLanding />} />
+        <Route path="/" element={<Home />} />
       </Routes>
     </div>
   )
