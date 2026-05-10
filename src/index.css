@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  body {
+    @apply font-body antialiased;
+    background-color: #F7F1E8;
+    color: #2F241C;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .btn-primary {
+    @apply px-8 py-3 bg-accent-gold text-white font-medium rounded-lg
+           transition-all duration-300 hover:bg-accent-gold-dark
+           hover:shadow-lg hover:-translate-y-0.5;
+  }
+  
+  .btn-secondary {
+    @apply px-8 py-3 border border-text-charcoal text-text-charcoal font-medium rounded-lg
+           transition-all duration-300 hover:bg-text-charcoal hover:text-white
+           hover:shadow-lg hover:-translate-y-0.5;
+  }
+  
+  .btn-outline-gold {
+    @apply px-6 py-2.5 border border-accent-gold text-accent-gold font-medium rounded-lg
+           transition-all duration-300 hover:bg-accent-gold hover:text-white;
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-24 px-4 md:px-8 lg:px-12;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+  
+  .gold-shimmer {
+    background: linear-gradient(
+      90deg,
+      #C6A46A 0%,
+      #D4BC7D 25%,
+      #C6A46A 50%,
+      #D4BC7D 75%,
+      #C6A46A 100%
+    );
+    background-size: 200% 100%;
+    @apply animate-shimmer;
+  }
+  
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-md;
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* Custom animations */
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-sparkle {
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+/* Custom scrollbar for carousel */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-primary-champagne rounded-full;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-accent-gold rounded-full;
+}
+
+/* Gradient overlay for images */
+.image-overlay {
+  @apply absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent;
+}
+
+/* Elegant divider */
+.elegant-divider {
+  @apply h-px bg-gradient-to-r from-transparent via-accent-gold to-transparent;
+}
+
+/* Card hover effect */
+.card-hover {
+  @apply transition-all duration-500 ease-out;
+}
+
+.card-hover:hover {
+  @apply shadow-xl;
+}
+
+.card-hover:hover img {
+  @apply scale-105;
+}
