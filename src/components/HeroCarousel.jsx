@@ -100,7 +100,7 @@ const HeroCarousel = () => {
               We transform your vision into elegant living spaces that reflect your unique personality and lifestyle.
             </p>
             <a
-              href="/portifolio"
+              href="/portifolio.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block font-semibold px-10 py-4 rounded-[4px] transition-all duration-300 hover:shadow-lg"
